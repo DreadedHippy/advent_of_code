@@ -21,7 +21,6 @@ pub fn day_1_first(input: String) {
 }
 
 pub fn day_1_second(input: String) {
-	
 	let lines = input.lines()
 		.map(|x| x.split_whitespace().map(|n: &str| n.parse::<i32>().unwrap()).collect::<Vec<_>>()
 	).collect::<Vec<_>>();
