@@ -1,9 +1,10 @@
 use std::{fs::File, io::Read};
 pub mod year_2024;
 pub mod year_2025;
+pub mod year_2026;
 
 fn main() {
-	year_2025::solve();
+	year_2026::solve();
 }
 
 pub fn read_puzzle_input(s: &str) -> String {
